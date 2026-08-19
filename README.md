@@ -135,5 +135,5 @@ Built as a hands-on project to practice and improve frontend and JavaScript deve
 ---
 
 ⭐ If you enjoyed the game, consider giving the repository a star!
-
 **Escape the road. Avoid the cops. Beat your high score. 🚗💨**
+
